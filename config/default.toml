@@ -1,0 +1,14 @@
+[ui]
+theme = "default"
+page_size = 20
+auto_refresh = true
+
+[analysis]
+default_sample_size = 1000
+enable_anomaly_detection = true
+correlation_threshold = 0.7
+
+[visualization]
+max_chart_width = 80
+max_chart_height = 20
+use_unicode = true

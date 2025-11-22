@@ -1,0 +1,30 @@
+[2025-11-16 15:27:03][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 15:27:03][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 15:27:03][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 17:50:52][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 17:50:52][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 17:50:52][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:14:48][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 18:14:48][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:14:48][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:17:30][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 18:17:30][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:17:30][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:25:33][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 18:25:33][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:25:33][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:35:39][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 18:35:39][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:35:39][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:35:48][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 18:35:48][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:35:48][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:35:51][lk_inside::data_core::blockchain_loader][INFO] Simulating connection to blockchain and generating dummy events.
+[2025-11-16 18:35:51][lk_inside::data_core::blockchain_loader][INFO] Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-16 18:35:51][lk_inside][INFO] Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-17 23:50:17] lk_inside::data_core::blockchain_loader INFO Simulating connection to blockchain and generating dummy events.
+[2025-11-17 23:50:17] lk_inside::data_core::blockchain_loader INFO Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-17 23:50:17] lk_inside INFO Successfully streamed blockchain data: 10 rows, 4 columns.
+[2025-11-18 19:16:54] lk_inside::data_core::blockchain_loader INFO Simulating connection to blockchain and generating dummy events.
+[2025-11-18 19:16:54] lk_inside::data_core::blockchain_loader INFO Generated dummy blockchain data: 10 rows, 4 columns.
+[2025-11-18 19:16:54] lk_inside INFO Successfully streamed blockchain data: 10 rows, 4 columns.
